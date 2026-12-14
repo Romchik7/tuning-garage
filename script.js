@@ -1,6 +1,6 @@
 const products=[
 {id:1,name:"Спортивный руль GT",category:"interior",categoryName:"Интерьер",price:12500,image: "images/01_steering_wheel.jpg",tag:"ХИТ"},
-{id:2,name:"Легкосплавные диски",category:"exterior",categoryName:"Экстерьер",price:38900,image: "images/03_alloy_wheel.jpg,tag:"ПОПУЛЯРНОЕ"},
+{id:2,name:"Легкосплавные диски",category:"exterior",categoryName:"Экстерьер",price:38900,image: "images/03_alloy_wheel.jpg",tag:"ПОПУЛЯРНОЕ"},
 {id:3,name:"Карбоновый спойлер",category:"exterior",categoryName:"Экстерьер",price:8900,image: "images/05_carbon_spoiler.jpg",tag:"НОВИНКА"},
 {id:4,name:"Спортивный воздушный фильтр",category:"performance",categoryName:"Тюнинг",price:4200,image: "images/07_performance_intake.jpg",tag:""},
 {id:5,name:"Спортивный выхлоп",category:"performance",categoryName:"Тюнинг",price:13900,image: "images/04_sport_exhaust.jpg",tag:""},
@@ -56,7 +56,7 @@ function renderProducts() {
 
 
 
-4. Как менять фотографии в будущем
+// Как менять фотографии в будущем
 function renderCart(){cart=cart.filter(x=>products.some(p=>p.id===x.id)&&Number.isInteger(x.qty)&&x.qty>0);document.getElementById("cartCount").textContent=cart.reduce((s,x)=>s+x.qty,0);document.getElementById("cartItems").innerHTML=cart.length?cart.map(x=>{const p=products.find(z=>z.id===x.id);return `<div class="cart-item"><div><b>${p.name}</b><small>${money(p.price)} × ${x.qty}</small></div><div class="qty-controls"><button data-qty="${p.id}" data-delta="-1" aria-label="Уменьшить">−</button><span>${x.qty}</span><button data-qty="${p.id}" data-delta="1" aria-label="Увеличить">+</button></div></div>`;}).join(""):'<p class="empty-cart">Корзина пока пуста.</p>';document.getElementById("cartTotal").textContent=money(cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0));localStorage.setItem("tg-cart",JSON.stringify(cart));}
 function add(id){const x=cart.find(x=>x.id===id);if(x)x.qty++;else cart.push({id,qty:1});renderCart();}
 function qty(id,delta){const x=cart.find(x=>x.id===id);if(x){x.qty+=delta;renderCart();}}

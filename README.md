@@ -17,3 +17,5 @@ TUNING GARAGE — учебный сайт магазина тюнинг-запч
 Для локального запуска откройте index.html через расширение Live Server в VS Code.
 
 Сайт публикуется через GitHub Actions и GitHub Pages. Workflow запускается после каждого push в main.
+
+Workflow now assigns a unique artifact name for every publication attempt.

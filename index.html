@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TUNING GARAGE — магазин автомобильных тюнинг-запчастей и аксессуаров.">
+  <title>TUNING GARAGE — детали для твоего авто</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header" id="top"><div class="container nav-wrap">
+  <a class="logo" href="#top"><span class="logo-mark">TG</span><span>TUNING<span class="accent"> GARAGE</span><small>ДЕТАЛИ ДЛЯ ТВОЕГО АВТО</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+  <nav class="nav" id="mainNav"><a href="#top">Главная</a><a href="#catalog">Каталог</a><a href="#about">О магазине</a><a href="#contacts">Контакты</a></nav>
+  <button class="cart-button" id="cartOpen">Корзина <span id="cartCount">0</span></button>
+</div></header>
+<main>
+<section class="hero"><div class="hero-shade"></div><div class="container hero-content">
+  <p class="eyebrow">СТИЛЬ • МОЩНОСТЬ • ИНДИВИДУАЛЬНОСТЬ</p>
+  <h1>СОЗДАЙ СВОЙ<br><span class="accent">УНИКАЛЬНЫЙ</span> АВТОМОБИЛЬ</h1>
+  <p class="hero-text">Тюнинг-запчасти и аксессуары, которые меняют характер твоего автомобиля.</p>
+  <a class="btn btn-primary" href="#catalog">СМОТРЕТЬ КАТАЛОГ ↗</a>
+</div><div class="hero-label">DRIVE YOUR STYLE</div></section>
+<section class="benefits"><div class="container benefit-grid">
+  <div><b>✦ Качественные детали</b><small>Проверенные товары</small></div>
+  <div><b>➜ Быстрая доставка</b><small>По всей России</small></div>
+  <div><b>◈ Помощь с выбором</b><small>Подскажем и ответим</small></div>
+</div></section>
+<section class="section" id="catalog"><div class="container">
+  <div class="section-heading"><div><p class="eyebrow">ПОДБЕРИ СВОЙ СТИЛЬ</p><h2>КАТАЛОГ <span class="accent">ТОВАРОВ</span></h2></div><p class="muted">Детали, с которых начинается<br>преображение автомобиля.</p></div>
+  <div class="catalog-tools"><div class="filters" id="filters">
+    <button class="filter active" data-category="all">Все товары</button><button class="filter" data-category="exterior">Экстерьер</button><button class="filter" data-category="interior">Интерьер</button><button class="filter" data-category="performance">Тюнинг</button>
+  </div><input type="search" id="searchInput" placeholder="Поиск товара..." aria-label="Поиск товара"></div>
+  <div class="product-grid" id="productGrid"></div>
+</div></section>
+<section class="promo"><div class="container promo-inner"><div><p class="eyebrow">ТВОЙ ПРОЕКТ — ТВОИ ПРАВИЛА</p><h2>НЕ ПРОСТО ЕДЬ.<br><span class="accent">ВЫДЕЛЯЙСЯ.</span></h2></div><p>Подбирай детали под свой характер. Начни с небольших изменений или создай полностью уникальный проект.</p><a href="#catalog" class="btn btn-outline">ВЫБРАТЬ ДЕТАЛИ ↗</a></div></section>
+<section class="section" id="about"><div class="container about-grid"><div class="about-image"><div class="image-caption">TUNING IS<br><span class="accent">A LIFESTYLE</span></div></div><div class="about-copy">
+  <p class="eyebrow">КТО МЫ ТАКИЕ</p><h2>БОЛЬШЕ, ЧЕМ<br><span class="accent">МАГАЗИН</span></h2>
+  <p>TUNING GARAGE — учебный проект интернет-магазина автомобильных тюнинг-запчастей. Его идея — собрать в одном месте детали и аксессуары для тех, кто хочет сделать свой автомобиль индивидуальным.</p>
+  <p>Товары разделены по категориям, а поиск и корзина помогают быстро найти нужную позицию.</p>
+  <div class="about-stat"><b>01</b><span>Удобный каталог<small>Всё необходимое в одном месте</small></span></div><div class="about-stat"><b>02</b><span>Простой интерфейс<small>Понятная навигация для каждого</small></span></div>
+</div></div></section>
+<section class="contact-section" id="contacts"><div class="container contact-grid"><div>
+  <p class="eyebrow">МЫ НА СВЯЗИ</p><h2>ЕСТЬ <span class="accent">ВОПРОСЫ?</span></h2><p class="muted">Оставь сообщение — мы свяжемся с тобой.</p>
+  <div class="contact-details"><p>✉ info@tuninggarage.example</p><p>☎ +7 (900) 000-00-00</p><p>⌖ Онлайн-магазин</p></div>
+</div><form class="contact-form" id="contactForm" novalidate>
+  <label>Твоё имя<input type="text" id="name" placeholder="Как к тебе обращаться?" required maxlength="50"></label>
+  <label>Электронная почта<input type="email" id="email" placeholder="name@example.com" required maxlength="100"></label>
+  <label>Сообщение<textarea id="message" rows="4" placeholder="Напиши свой вопрос..." required maxlength="500"></textarea></label>
+  <button class="btn btn-primary" type="submit">ОТПРАВИТЬ СООБЩЕНИЕ ↗</button><p class="form-message" id="formMessage" aria-live="polite"></p><small class="form-note">Демонстрационная форма: данные не отправляются на сервер.</small>
+</form></div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><a class="logo" href="#top"><span class="logo-mark">TG</span><span>TUNING<span class="accent"> GARAGE</span><small>ДЕТАЛИ ДЛЯ ТВОЕГО АВТО</small></span></a><p>© 2026 TUNING GARAGE. Учебный проект.</p><a href="#top">НАВЕРХ ↑</a></div></footer>
+<div class="overlay" id="overlay"></div><aside class="cart-drawer" id="cartDrawer" aria-label="Корзина">
+  <div class="cart-head"><h2>ТВОЯ КОРЗИНА</h2><button id="cartClose" class="close-btn" aria-label="Закрыть">✕</button></div>
+  <div id="cartItems" class="cart-items"><p class="empty-cart">Корзина пока пуста.</p></div>
+  <div class="cart-bottom"><div class="total-row"><span>Итого:</span><b id="cartTotal">0 ₽</b></div><button id="checkoutBtn" class="btn btn-primary full-btn">ОФОРМИТЬ ЗАКАЗ</button><small>Демонстрационный сайт: оформление заказа не подключено.</small></div>
+</aside>
+<script src="script.js"></script>
+</body></html>

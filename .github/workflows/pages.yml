@@ -32,12 +32,12 @@ jobs:
           mkdir -p images
           cat .github/assets/product-sprite.webp.b64part1 \
               .github/assets/product-sprite.webp.b64part2 \
-              .github/assets/product-sprite.webp.b64part2b \
               .github/assets/product-sprite.webp.b64part3 \
               .github/assets/product-sprite.webp.b64part4 \
-              .github/assets/product-sprite.webp.b64part5 | base64 --decode > images/product-sprite.webp
+              .github/assets/product-sprite.webp.b64part5 | tr -d '\\n' | base64 --decode > images/product-sprite.webp
           test "$(head -c 4 images/product-sprite.webp)" = "RIFF"
           test "$(dd if=images/product-sprite.webp bs=1 skip=8 count=4 2>/dev/null)" = "WEBP"
+          file images/product-sprite.webp
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
